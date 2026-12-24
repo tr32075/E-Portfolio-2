@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Portfolio | นายชนบดี ปิ่นศรี - วิศวกรรมศาสตร์ สจล.</title>
+  <meta name="description" content="เว็บไซต์ E-Portfolio ของนายชนบดี ปิ่นศรี นักเรียนชั้นมัธยมศึกษาปีที่ 6 โรงเรียนธัญรัตน์ ผู้สนใจด้านการไฟฟ้า" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-bolt"></i></span>
+        <span class="logo-text">ชนบดี <span class="yellow">ปิ่นศรี</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="เปิด/ปิดเมนูนำทาง">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active">หน้าแรก</a>
+        <a href="#about" class="nav-link">ประวัติ</a>
+        <a href="#skills" class="nav-link">ทักษะ</a>
+        <a href="#projects" class="nav-link">ผลงาน</a>
+        <a href="#activities" class="nav-link">กิจกรรม &amp; เกียรติบัตร</a>
+        <a href="#contact" class="nav-link btn-nav">ติดต่อ</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section (Classic Editorial Style) -->
+  <section id="home" class="hero">
+    <div class="container hero-container">
+      <div class="hero-content reveal">
+        <div class="badge">
+          <i class="fa-solid fa-graduation-cap"></i> E-Portfolio • นักเรียนชั้น ม.6 โรงเรียนธัญรัตน์
+        </div>
+        <h1 class="hero-title">
+          นายชนบดี ปิ่นศรี
+        </h1>
+        <p class="hero-subtitle">
+          เป้าหมาย: <strong>คณะวิศวกรรมศาสตร์</strong><br />
+          สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง (สจล.)
+        </p>
+        <div class="classic-rule"></div>
+        <p class="hero-desc">
+          “มีความสนใจและมุ่งมั่นในการศึกษาด้าน<strong>การไฟฟ้า</strong>และการทำงานเกี่ยวกับระบบไฟฟ้า
+          เพื่อนำความรู้ไปพัฒนาและสร้างสรรค์ประโยชน์ให้แก่สังคม”
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fa-solid fa-folder-open"></i> ชมผลงานและโครงงาน
+          </a>
+          <a href="#about" class="btn btn-outline">
+            <i class="fa-solid fa-user"></i> ประวัติส่วนตัว
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper reveal">
+        <div class="classic-frame">
+          <img src="assets/profile.jpg" alt="รูปโปรไฟล์ นายชนบดี ปิ่นศรี" class="profile-img" />
+          <div class="frame-caption">นายชนบดี ปิ่นศรี • ม.6 โรงเรียนธัญรัตน์</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Education Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">ABOUT &amp; EDUCATION</span>
+        <h2 class="section-title">ประวัติส่วนตัวและแรงบันดาลใจ</h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="card reveal">
+          <h3 class="card-heading"><i class="fa-solid fa-id-card"></i> ข้อมูลส่วนตัวเบื้องต้น</h3>
+          <ul class="info-list">
+            <li><span>ชื่อ-นามสกุล</span> <strong>นายชนบดี ปิ่นศรี</strong></li>
+            <li><span>ระดับชั้น</span> <strong>มัธยมศึกษาปีที่ 6</strong></li>
+            <li><span>สถานศึกษา</span> <strong>โรงเรียนธัญรัตน์</strong></li>
+            <li><span>แผนการเรียน</span> <strong>วิทยาศาสตร์-คณิตศาสตร์ <em class="sample-tag">ข้อมูลตัวอย่าง</em></strong></li>
+            <li><span>ความสนใจหลัก</span> <strong>การไฟฟ้า และการทำงานเกี่ยวกับไฟฟ้าเพื่อสร้างประโยชน์</strong></li>
+            <li><span>เป้าหมาย</span> <strong>คณะวิศวกรรมศาสตร์ สจล.</strong></li>
+          </ul>
+          <p class="privacy-note">
+            <i class="fa-solid fa-shield-halved"></i> ไม่เปิดเผยข้อมูลส่วนบุคคลที่ละเอียดอ่อน เช่น เลขบัตรประชาชน วันเกิด หรือที่อยู่ส่วนตัว
+          </p>
+        </div>
+
+        <div class="card reveal">
+          <h3 class="card-heading"><i class="fa-solid fa-lightbulb"></i> เหตุผลที่อยากเรียนวิศวกรรมศาสตร์</h3>
+          <p class="text-body">
+            ผมมีความสนใจในการทำงานของระบบไฟฟ้าและวงจรไฟฟ้ารอบตัวมาโดยตลอด เพราะเชื่อว่าพลังงานไฟฟ้าเป็นรากฐานสำคัญที่ช่วยให้เทคโนโลยีและชีวิตประจำวันดำเนินไปได้อย่างสะดวกและปลอดภัย
+          </p>
+          <p class="text-body">
+            จึงตั้งใจเข้าศึกษาต่อใน<strong>คณะวิศวกรรมศาสตร์ สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง (สจล.)</strong> เพื่อเรียนรู้ทั้งภาคทฤษฎีและภาคปฏิบัติอย่างจริงจัง พร้อมนำความรู้ทางด้านไฟฟ้าไปสร้างประโยชน์แก่ส่วนรวมในอนาคต
+          </p>
+        </div>
+      </div>
+
+      <div class="timeline-wrapper reveal">
+        <h3 class="sub-heading"><i class="fa-solid fa-book-open"></i> ประวัติการศึกษา</h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content card">
+              <span class="timeline-year">พ.ศ. 2567 – 2569 (ปัจจุบัน)</span>
+              <h4>มัธยมศึกษาตอนปลาย (ม.4 – ม.6)</h4>
+              <p class="school-name">โรงเรียนธัญรัตน์</p>
+              <p class="timeline-desc">แผนการเรียนวิทยาศาสตร์-คณิตศาสตร์ | เกรดเฉลี่ยสะสม (GPAX): 3.xx <span class="sample-tag">ข้อมูลตัวอย่าง</span></p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content card">
+              <span class="timeline-year">พ.ศ. 2564 – 2566</span>
+              <h4>มัธยมศึกษาตอนต้น (ม.1 – ม.3)</h4>
+              <p class="school-name">โรงเรียนธัญรัตน์ <span class="sample-tag">ข้อมูลตัวอย่าง</span></p>
+              <p class="timeline-desc">เริ่มต้นความสนใจในวิชาวิทยาศาสตร์และการทดลองต่อวงจรไฟฟ้าเบื้องต้น</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section section-light">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">SKILLS &amp; ABILITIES</span>
+        <h2 class="section-title">ทักษะและความสามารถ</h2>
+        <p class="section-subtitle">ทักษะพื้นฐานด้านไฟฟ้าและการทำงาน <span class="sample-tag">ข้อมูลตัวอย่าง</span></p>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-plug-circle-bolt"></i></div>
+          <h3>พื้นฐานงานไฟฟ้า &amp; วงจร</h3>
+          <p>เข้าใจการต่อวงจรอนุกรม-ขนาน กฎของโอห์ม การใช้มัลติมิเตอร์ และความปลอดภัยทางไฟฟ้าเบื้องต้น</p>
+          <div class="progress-bar"><div class="progress-fill" style="--percent: 85%;"></div></div>
+          <span class="percent-label">85%</span>
+        </div>
+
+        <div class="skill-card card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-microchip"></i></div>
+          <h3>ไมโครคอนโทรลเลอร์ &amp; IoT</h3>
+          <p>พื้นฐานการเขียนโปรแกรมควบคุมบอร์ด Arduino / ESP32 ร่วมกับเซ็นเซอร์และรีเลย์</p>
+          <div class="progress-bar"><div class="progress-fill" style="--percent: 78%;"></div></div>
+          <span class="percent-label">78%</span>
+        </div>
+
+        <div class="skill-card card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+          <h3>การเขียนโปรแกรม &amp; เว็บ</h3>
+          <p>พื้นฐานภาษา C/C++ สำหรับงานสมองกลฝังตัว และ HTML, CSS, JavaScript</p>
+          <div class="progress-bar"><div class="progress-fill" style="--percent: 72%;"></div></div>
+          <span class="percent-label">72%</span>
+        </div>
+
+        <div class="skill-card card reveal">
+          <div class="skill-icon"><i class="fa-solid fa-users"></i></div>
+          <h3>การทำงานเป็นทีม &amp; ปฏิบัติการ</h3>
+          <p>มีความรับผิดชอบ ทำงานร่วมกับผู้อื่นได้ดี และพร้อมเรียนรู้จากการลงมือปฏิบัติจริง</p>
+          <div class="progress-bar"><div class="progress-fill" style="--percent: 90%;"></div></div>
+          <span class="percent-label">90%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">PROJECTS &amp; WORKS</span>
+        <h2 class="section-title">ผลงานและโครงงาน</h2>
+        <p class="section-subtitle">โครงงานต้นแบบด้านไฟฟ้า <span class="sample-tag">ข้อมูลตัวอย่าง (แก้ไขได้ภายหลัง)</span></p>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card card reveal">
+          <div class="project-img-wrap">
+            <img src="assets/project-1.svg" alt="Smart Energy Meter ตัวอย่าง" />
+            <span class="project-badge">ข้อมูลตัวอย่าง</span>
+          </div>
+          <div class="project-body">
+            <h3>เครื่องวัดการใช้พลังงานไฟฟ้าอัจฉริยะ</h3>
+            <p>ระบบติดตามค่ากระแส แรงดัน และกำลังไฟฟ้าด้วย ESP32 และเซ็นเซอร์ PZEM-004T เพื่อช่วยประหยัดพลังงาน</p>
+            <div class="tags"><span>ESP32</span><span>PZEM-004T</span><span>IoT</span></div>
+            <a href="https://github.com/username/smart-energy-meter" target="_blank" rel="noopener noreferrer" class="btn-link">
+              <i class="fa-brands fa-github"></i> ดูโค้ดบน GitHub
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card card reveal">
+          <div class="project-img-wrap">
+            <img src="assets/project-2.svg" alt="Solar Tracking System ตัวอย่าง" />
+            <span class="project-badge">ข้อมูลตัวอย่าง</span>
+          </div>
+          <div class="project-body">
+            <h3>ระบบปรับมุมแผงโซลาร์เซลล์ตามแสงอาทิตย์</h3>
+            <p>ต้นแบบแผงโซลาร์เซลล์ที่ใช้เซ็นเซอร์ LDR ตรวจจับทิศทางแสงอาทิตย์ และควบคุม Servo Motor</p>
+            <div class="tags"><span>Solar Cell</span><span>Arduino</span><span>Servo</span></div>
+            <a href="https://github.com/username/solar-tracking-system" target="_blank" rel="noopener noreferrer" class="btn-link">
+              <i class="fa-brands fa-github"></i> ดูโค้ดบน GitHub
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card card reveal">
+          <div class="project-img-wrap">
+            <img src="assets/project-3.svg" alt="Electrical Safety Simulator ตัวอย่าง" />
+            <span class="project-badge">ข้อมูลตัวอย่าง</span>
+          </div>
+          <div class="project-body">
+            <h3>ชุดสาธิตระบบป้องกันไฟเกินและลัดวงจร</h3>
+            <p>บอร์ดจำลองการทำงานของรีเลย์ตัดวงจรอัตโนมัติเมื่อกระแสไฟฟ้าเกินกำหนด เพื่อการเรียนรู้เรื่องความปลอดภัย</p>
+            <div class="tags"><span>Safety</span><span>Relay</span><span>Circuit</span></div>
+            <a href="https://github.com/username/electrical-safety-sim" target="_blank" rel="noopener noreferrer" class="btn-link">
+              <i class="fa-brands fa-github"></i> ดูโค้ดบน GitHub
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Activities & Certificates Section -->
+  <section id="activities" class="section section-light">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">ACTIVITIES &amp; CERTIFICATES</span>
+        <h2 class="section-title">กิจกรรมและเกียรติบัตร</h2>
+        <p class="section-subtitle">ประสบการณ์ภาคปฏิบัติและเกียรติบัตรสะสมผลงาน</p>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="gallery-grid reveal">
+        <figure class="gallery-card card">
+          <img src="assets/activity-1.jpg" alt="กิจกรรมค่าย RSU Engineering Camp 2026" />
+          <figcaption>
+            <span class="cert-date">RSU Engineering Camp 2026</span>
+            <h3>ฝึกปฏิบัติการในห้องปฏิบัติการวิศวกรรม</h3>
+            <p>ลงมือปฏิบัติจริงร่วมกับเพื่อนในค่ายเพื่อฝึกทักษะกระบวนการทางวิศวกรรมและการทำงานเป็นทีม</p>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-card card">
+          <img src="assets/activity-2.jpg" alt="กิจกรรมทดลองภาคปฏิบัติ RSU Engineering Camp 2026" />
+          <figcaption>
+            <span class="cert-date">RSU Engineering Camp 2026</span>
+            <h3>การทำงานเป็นทีมและทดลองภาคปฏิบัติ</h3>
+            <p>เรียนรู้ขั้นตอนการทำงานจริงในห้องปฏิบัติการ พร้อมแลกเปลี่ยนความคิดเห็นและแก้ไขปัญหาร่วมกัน</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="cert-grid">
+        <div class="cert-card card reveal">
+          <img src="assets/cert-1.svg" alt="เกียรติบัตรค่ายวิศวกรรม ตัวอย่าง" />
+          <div class="cert-info">
+            <span class="cert-date">ปีการศึกษา 2568 • ข้อมูลตัวอย่าง</span>
+            <h3>ค่ายอบรมพื้นฐานวิศวกรรมไฟฟ้า</h3>
+            <p>เข้าร่วมฝึกปฏิบัติการต่อวงจรไฟฟ้าและการวัดค่าทางไฟฟ้าเบื้องต้น</p>
+          </div>
+        </div>
+
+        <div class="cert-card card reveal">
+          <img src="assets/cert-2.svg" alt="เกียรติบัตรการแข่งขันวิทยาศาสตร์ ตัวอย่าง" />
+          <div class="cert-info">
+            <span class="cert-date">ปีการศึกษา 2567 • ข้อมูลตัวอย่าง</span>
+            <h3>รางวัลเหรียญทอง การแข่งขันโครงงานวิทยาศาสตร์</h3>
+            <p>นำเสนอแนวคิดโครงงานด้านพลังงานไฟฟ้าและนวัตกรรมเพื่อการใช้งานในโรงเรียน</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">CONTACT</span>
+        <h2 class="section-title">ช่องทางติดต่อ</h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="contact-card card reveal">
+        <p class="contact-lead">
+          ยินดีรับคำแนะนำและแลกเปลี่ยนความรู้ด้านวิศวกรรมไฟฟ้าและเทคโนโลยีครับ<br />
+          <small class="sample-tag">หมายเหตุ: อีเมลและ GitHub ด้านล่างเป็นข้อมูลตัวอย่าง สามารถแก้ไขเป็นของจริงได้ในไฟล์ index.html</small>
+        </p>
+        <div class="contact-grid">
+          <a href="mailto:chanabodee.example@email.com" class="contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <strong>อีเมล (ตัวอย่าง)</strong>
+              <span>chanabodee.example@email.com</span>
+            </div>
+          </a>
+          <a href="https://github.com/username" target="_blank" rel="noopener noreferrer" class="contact-item">
+            <i class="fa-brands fa-github"></i>
+            <div>
+              <strong>GitHub (ตัวอย่าง)</strong>
+              <span>github.com/username</span>
+            </div>
+          </a>
+          <div class="contact-item">
+            <i class="fa-solid fa-school"></i>
+            <div>
+              <strong>สถานศึกษา</strong>
+              <span>โรงเรียนธัญรัตน์</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 นายชนบดี ปิ่นศรี | E-Portfolio คณะวิศวกรรมศาสตร์ สจล.</p>
+      <p class="footer-sub">Classic Style • HTML / CSS / JavaScript • รองรับ GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

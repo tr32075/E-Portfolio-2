@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <rect width="480" height="300" fill="#0F172A"/>
+  <rect x="10" y="10" width="460" height="280" fill="none" stroke="#EAB308" stroke-width="1.5" opacity="0.7"/>
+  <rect x="16" y="16" width="448" height="268" fill="none" stroke="#0EA5E9" stroke-width="1" opacity="0.4"/>
+  
+            <rect x="140" y="92" width="200" height="132" rx="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+            <rect x="150" y="102" width="180" height="112" fill="none" stroke="#EAB308" stroke-width="1.5"/>
+            <line x1="175" y1="132" x2="305" y2="132" stroke="#0284C7" stroke-width="4" stroke-linecap="round"/>
+            <line x1="190" y1="156" x2="290" y2="156" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="240" cy="192" r="16" fill="#EAB308"/>
+            <path d="M233 192 L238 197 L248 186" stroke="#0F172A" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        
+  <text x="240" y="264" font-family="sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Engineering Workshop Certificate</text>
+  <text x="240" y="283" font-family="sans-serif" font-size="11" fill="#FDE047" text-anchor="middle">Certificate of Participation • ข้อมูลตัวอย่าง</text>
+</svg>

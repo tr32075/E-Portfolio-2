@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" width="480" height="300">
+  <rect width="480" height="300" fill="#0F172A"/>
+  <rect x="10" y="10" width="460" height="280" fill="none" stroke="#EAB308" stroke-width="1.5" opacity="0.7"/>
+  <rect x="16" y="16" width="448" height="268" fill="none" stroke="#0EA5E9" stroke-width="1" opacity="0.4"/>
+  
+            <circle cx="240" cy="118" r="28" fill="#EAB308"/>
+            <g stroke="#EAB308" stroke-width="3.5" stroke-linecap="round">
+                <line x1="240" y1="74" x2="240" y2="62"/>
+                <line x1="240" y1="162" x2="240" y2="174"/>
+                <line x1="196" y1="118" x2="184" y2="118"/>
+                <line x1="284" y1="118" x2="296" y2="118"/>
+            </g>
+            <polygon points="150,235 190,170 290,170 330,235" fill="#0F172A" stroke="#0EA5E9" stroke-width="2.5"/>
+            <line x1="240" y1="170" x2="240" y2="235" stroke="#0EA5E9" stroke-width="2"/>
+            <line x1="170" y1="202" x2="310" y2="202" stroke="#0EA5E9" stroke-width="2"/>
+        
+  <text x="240" y="264" font-family="sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">Solar Tracking System</text>
+  <text x="240" y="283" font-family="sans-serif" font-size="11" fill="#FDE047" text-anchor="middle">LDR Sensors & Servo Motor • ข้อมูลตัวอย่าง</text>
+</svg>
